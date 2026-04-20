@@ -1,0 +1,112 @@
+NX Nastran V12.2 (Intel64 Family 6 Model 183 Stepping 1 Windows 10  ) Control File:
+-------------------------------------------------------------------
+Nastran BUFFSIZE=32769 $(d:/program files/siemens/nx 12.0/nxnastran/conf/nast12.rcf[1])
+Nastran BUFFPOOL=20.0X $(d:/program files/siemens/nx 12.0/nxnastran/conf/nast12.rcf[4])
+Nastran DIAGA=128 DIAGB=0 $(d:/program files/siemens/nx 12.0/nxnastran/conf/nast12.rcf[8])
+Nastran SYSTEM(442)=2 $(command line[5])
+Nastran REAL=4265738240 $(Memory limit for MPI and other specialized modules)
+JID='E:\¹¤×÷\UG12.0\171.Éú²úÏß\Ë¿¸Ü_sim1-solution_1.dat'
+OUT='./Ë¿¸Ü_sim1-solution_1'
+MEM=1920289792
+MACH='Intel64 Family 6 Model 183 Stepping 1'
+OPER='Windows 10'
+OSV=' '
+MODEL='Intel(R) Core(TM) i5-14600KF (DESKTOP-SA168LS)'
+CONFIG=8666
+NPROC=20
+symbol=DELDIR='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/nast/del' $(program default)
+symbol=DEMODIR='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/nast/demo' $(program default)
+symbol=SSSALTERDIR='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/nast/misc/sssalter' $(program default)
+symbol=TPLDIR='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/nast/tpl' $(program default)
+SDIR='C:\TEMP/Ë¿¸Ü_sim1-solution_1.T7788_8'
+DBS='c:/temp/Ë¿¸Ü_sim1-solution_1.T7788_8'
+SCR=yes
+SMEM=20.0X
+NEWDEL='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/SSS'
+DEL='NXNDEF'
+AUTH='C:\ProgramData\Siemens\siemens_SSQ.dat'
+AUTHQUE=0
+MSGCAT='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/analysis.msg'
+MSGDEST='f06'
+PROG=bundle
+NEWS='d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/nast/news.txt'
+UMATLIB='libnxumat.dll'
+-------------------------------------------------------------------
+NXN_ISHELLPATH=D:\Program Files\Siemens\NX 12.0\nxnastran\bin
+NXN_JIDPATH=
+PATH=d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl;d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/sysnoise;d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/sml;d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/impi/bin;d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/monitor;D:\Program Files\Siemens\NX 12.0\nxbin;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\Windows Kits\8.1\Windows Performance Toolkit\;C:\Program Files\dotnet\;C:\Program Files (x86)\Windows Kits\10\Windows Performance Toolkit\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;D:\Program Files\MATLAB\R2024b\runtime\win64;D:\Program Files\MATLAB\R2024b\bin;D:\Program Files\Siemens\NX2312\CAPITALINTEGRATION\capitalnxremote\;C:\Users\M\AppData\Local\Microsoft\WindowsApps;
+Command Line: Ë¿¸Ü_sim1-solution_1.dat prog=bundle old=no scratch=yes sys442=2
+Current Dir: E:\¹¤×÷\UG12.0\171.Éú²úÏß
+Executable:  d:/program files/siemens/nx 12.0/nxnastran/nxn12p02/em64tntl/analysis.exe
+NXN_MSG:     stderr
+FPE:         no
+-------------------------------------------------------------------
+Current resource limits:
+ Physical memory:                    32557 MB
+ Physical memory available:          16823 MB
+ Paging file size:                   34605 MB
+ Paging file size available:         14479 MB
+ Virtual memory:                 134217727 MB
+ Virtual memory available:       134213548 MB
+-------------------------------------------------------------------
+System configuration:
+ Hostname:         DESKTOP-SA168LS
+ Architecture:     em64tnt
+ Platform:         Intel64 Family 6 Model 183 Stepping 1 Windows 10  
+ Model:            Intel(R) Core(TM) i5-14600KF
+ Clock freq.:      3494 MHz
+ Number of CPUs:   20
+ Executable:       standard
+ Raw model ID:     8666
+ Config number:    8666
+ Physical memory:  32557 MB
+ Virtual memory:   34605 MB
+ Numeric format:   64-bit little-endian IEEE.
+ Bytes per word:   8
+ Disk block size:  512 bytes (64 words)
+ Remote shell cmd: Remote capabilities not available.
+-------------------------------------------------------------------
+NX Nastran started  Sun Apr 12 15:10:08 Ö 2026
+ 15:10:08  Beginning Analysis
+
+ 15:10:08  NX NASTRAN Authorization Information - System Attributes
+ 15:10:08  --------------------------------------------------------
+ 15:10:08  Model: Intel(R) Core(TM) i5-14600KF (DE
+ 15:10:08  Machine: Intel64 Family 6 Model 183 Stepp
+ 15:10:08  OS: Windows 10
+ 15:10:08  Version:
+ 15:10:08  License File(s): C:\ProgramData\Siemens\siemens_SSQ.dat
+
+
+ 15:10:13  NX NASTRAN Licensing Information
+ 15:10:13  -------------------------------
+ 15:10:13  Sold To ID:            1002010 - *SolidSQUAD*
+ 15:10:13  Webkey Access Code:    5555555555
+ 15:10:13  License File Issuer:   UGS
+
+
+ 15:10:13  NX NASTRAN Authorization Information - Checkout Successful
+ 15:10:13  ----------------------------------------------------------
+ 15:10:13  License for module NX Nastran Basic - NX Desktop (Bundle)  checked out successfully
+
+ 15:10:13  Loading Shared Library D:\Program Files\Siemens\NX 12.0\nxcae_extras\tmg\exe\mayamoncomm.dll
+
+Starting viewer with UGII_MONITOR_DIR set to 'D:\Program Files\Siemens\NX 12.0\nxcae_extras\tmg\exe'
+Starting monitor viewer at D:\Program Files\Siemens\NX 12.0\nxcae_extras\tmg\exe/xcsmon_viewer.exe
+ 15:10:16  Analysis started.
+ 15:10:16  Geometry access/verification to CAD part initiated (if needed).
+ 15:10:16  Geometry access/verification to CAD part successfully completed (if needed).
+ 15:10:16  Finite element model generation started.
+ 15:10:17  Finite element model generated 217698 degrees of freedom.
+ 15:10:17  Finite element model generation successfully completed.
+ 15:10:17  Application of Loads and Boundary Conditions to the finite element model started.
+ 15:10:17  Application of Loads and Boundary Conditions to the finite element model successfully completed.
+ 15:10:20  Solution of the system equations for linear statics started.
+ 15:10:20  Solution of the system equations for linear statics successfully completed.
+ 15:10:21  Linear static analysis completed.
+ 15:10:25  NSEXIT: EXIT(0)
+ 15:10:25  Analysis complete  0
+Real:       16.469 seconds ( 0:00:16.469)
+User:       13.765 seconds ( 0:00:13.765)
+Sys:         0.531 seconds ( 0:00:00.531)
+NX Nastran finished Sun Apr 12 15:10:25 Ö 2026
